@@ -1,0 +1,5 @@
+{
+  "name": "Orion Rootkit Hunter",
+  "description": "A sophisticated kernel-level memory analysis dashboard for detecting hidden rootkits using Cross-View analysis, SSDT scanning, and advanced memory forensics.",
+  "requestFramePermissions": []
+}
